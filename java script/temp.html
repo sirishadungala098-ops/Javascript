@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="number" id="number" placeholder="Enter a temparature">
+    <button onclick="check()">check</button>
+    <p id="result"></p>
+    <script>
+        function check() {
+            let temperature = Number(document.getElementById("number").value);
+            let result = document.getElementById("result");
+
+            if (temperature >= 40) {
+                result.innerHTML = "High temperature";
+            } 
+            else {
+                result.innerHTML = "The weather is normal";
+            }
+        }
+    </script>
+</body>
+</html>
